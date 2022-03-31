@@ -8,7 +8,7 @@
 >>- REFACTOR: 리펙토링
 >>- TEST: 테스트 코트, 리펙토링 테스트 코드 추가
 
->># Git Commit 규칙
+>># Git Branch 규칙
 >>
 >>- 각 브런치의 의미
 >>    - master :배포Branch
